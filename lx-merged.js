@@ -1,7 +1,7 @@
 /*!
- * @name 合并音源-Lite-12源聚合(20261204)
- * @description 合并 pdone/lx-music-source 2026-12-04 01:12 健康检测为「可用」的音源 + 1010手机版，任一成功即返回。原作者见各源头部。仅供学习交流，请支持正版音乐，禁止批量下载。
- * @version 1.0.2-20261204
+ * @name 合并音源-Lite-12源聚合(20261207)
+ * @description 合并 pdone/lx-music-source 2026-12-05 17:21 健康检测为「可用」的音源 + 1010手机版，任一成功即返回。原作者见各源头部。仅供学习交流，请支持正版音乐，禁止批量下载。
+ * @version 1.0.2-20261207
  * @author Muse合并（原作者：全豆要/轻量/星澜/杰翔/星海/溯音/幻音/HYW/非常刀/HelloWorld/1010/fish）
  * @homepage https://github.com/pdone/lx-music-source
  */
